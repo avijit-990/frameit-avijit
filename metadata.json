@@ -1,0 +1,6 @@
+{
+  "name": "FRAMEIT-Avijit",
+  "description": "An elegant web-based image framing application to upload photos, apply custom designer frames, adjust positioning and scale, and download the high-resolution composition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
