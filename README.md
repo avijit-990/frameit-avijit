@@ -1,10 +1,16 @@
-## Run Locally
+# Project Name
 
-**Prerequisites:**  Node.js
+A modern web application built with Node.js and npm.
 
+## Requirements
 
-1. Install dependencies:
-   `npm install`
+Before running this project, make sure you have the following installed:
 
-2. Run the app:
-   `npm run dev`
+- Node.js
+- npm
+
+You can check your installed versions using:
+
+```bash
+node -v
+npm -v
