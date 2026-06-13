@@ -12,5 +12,5 @@ Before running this project, make sure you have the following installed:
 You can check your installed versions using:
 
 ```bash
-npm install -v
-npm run dev -v
+npm install 
+npm run dev 
